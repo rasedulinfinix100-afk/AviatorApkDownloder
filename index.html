@@ -50,7 +50,7 @@ body{background:radial-gradient(ellipse at 50% 48%,#a90020 0%,#65000f 43%,#19000
 .visual{max-height:none;min-height:0;flex:1 1 auto;width:calc(100% + 16px);margin:0 -8px}
 .visual:before,.visual:after{display:none}
 .orbit{width:115%;height:clamp(150px,28vw,230px);left:-8%;top:50%;transform:translateY(-50%) rotate(-15deg);border-radius:50%;border:0;border-bottom:3px solid rgba(255,20,65,.7);background:transparent;box-shadow:0 15px 25px -18px #ff244e}
-.plane{width:clamp(210px,70vw,360px);max-width:90%;height:auto;aspect-ratio:1.45;transform:rotate(42deg);filter:drop-shadow(0 12px 22px rgba(0,0,0,.55)) drop-shadow(0 0 16px rgba(255,20,65,.65))}
+.plane{display:block;width:clamp(210px,70vw,420px);max-width:94%;height:auto;aspect-ratio:auto;object-fit:contain;transform:none;filter:drop-shadow(0 12px 22px rgba(0,0,0,.55)) drop-shadow(0 0 16px rgba(255,20,65,.65))}
 .multiplier{right:5%;top:10%;border:2px solid rgba(255,49,91,.85);border-radius:24px;background:rgba(66,0,17,.72);box-shadow:0 0 24px rgba(255,0,55,.35);color:#ff9db2;font-size:clamp(20px,5vw,29px);padding:12px 18px}
 .copy{display:contents}.kicker,h1,.copy p{display:none}
 .actions{position:relative;flex:none;width:100%;margin:0;gap:clamp(10px,1.8svh,15px);padding-bottom:clamp(8px,1.5svh,16px)}
@@ -58,7 +58,7 @@ body{background:radial-gradient(ellipse at 50% 48%,#a90020 0%,#65000f 43%,#19000
 .support{background:linear-gradient(145deg,rgba(57,35,46,.96),rgba(38,14,25,.96));border:1px solid rgba(255,160,180,.42);color:#fff}
 .download{background:linear-gradient(105deg,#ed003c,#ff315f 65%,#ff5578);border-color:rgba(255,160,180,.6);box-shadow:0 9px 28px rgba(255,0,58,.3),inset 0 1px 0 rgba(255,255,255,.3)}
 .footer{border-color:rgba(255,140,160,.22);color:#c5a0aa}.footer span:last-child{color:#e4b5c0}
-@media(max-height:700px){.visual{min-height:0}.plane{width:clamp(175px,58vw,280px)}.actions{margin:0}.action{min-height:50px}}
+@media(max-height:700px){.visual{min-height:0}.plane{width:clamp(175px,58vw,320px)}.actions{margin:0}.action{min-height:50px}}
 </style>
 </head>
 <body>
@@ -70,7 +70,7 @@ body{background:radial-gradient(ellipse at 50% 48%,#a90020 0%,#65000f 43%,#19000
 </header>
 <section class="visual" aria-label="Aviator aircraft illustration">
 <span class="orbit"></span>
-<svg class="plane" viewBox="0 0 400 260" aria-hidden="true"><defs><linearGradient id="jetMetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset=".42" stop-color="#dce5ef"/><stop offset=".72" stop-color="#9eafc1"/><stop offset="1" stop-color="#f7fbff"/></linearGradient><linearGradient id="jetBody" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".58" stop-color="#d9e2ec"/><stop offset="1" stop-color="#8d9bad"/></linearGradient></defs><g fill="url(#jetMetal)" stroke="#ff7895" stroke-width="2.2" stroke-linejoin="round"><path d="M200 12 Q211 17 214 42 L224 103 L365 158 Q378 165 370 174 L354 181 L222 148 L218 207 L257 231 L252 242 L200 222 L148 242 L143 231 L182 207 L178 148 L46 181 L30 174 Q22 165 35 158 L176 103 L186 42 Q189 17 200 12Z"/><path d="M200 184 L229 222 L200 211 L171 222Z" fill="#b7c4d2"/><path d="M190 42 Q200 29 210 42 L218 115 L200 135 L182 115Z" fill="url(#jetBody)" stroke="#ffffff" stroke-width="1.5"/></g><path d="M200 19 L200 207" stroke="#ffffff" stroke-width="2" opacity=".65"/><path d="M182 117 L200 133 L218 117" fill="none" stroke="#75889b" stroke-width="2" opacity=".8"/></svg>
+<img class="plane" src="/assets/images/aviator-aircraft.png" alt="Aviator aircraft" />
 <span class="multiplier">×2.45</span>
 </section>
 <section class="copy"><div class="actions">
